@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f4f7;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+main {
+  background: #fff;
+  padding: 2.5rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 380px;
+}
+
+h2 {
+  color: #161c37;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #161c37;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  border: 1.5px solid #cbd2d9;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #5b7ef5;
+  box-shadow: 0 0 6px #7a96f9;
+}
+
+.error {
+  font-size: 0.85rem;
+  color: #e03131;
+  margin-bottom: 0.75rem;
+  min-height: 18px;
+}
+
+.show-password {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #161c37;
+}
+
+.show-password input {
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  background-color: #5b7ef5;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.7rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+button:disabled {
+  background-color: #aac1ff;
+  cursor: not-allowed;
+}
+
+button:not(:disabled):hover {
+  background-color: #3a57f9;
+}
+
+.submit-error {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #e03131;
+  text-align: center;
+  min-height: 20px;
+}
